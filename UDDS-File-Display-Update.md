@@ -2,7 +2,8 @@
 
 ##  SHOW FILES FIELDS AND RELATIONS AND ALLOWS UPDATE ==
 
-The manual that describes the 5250 data stream is 5494 Remote Control Unit, Functions Reference. SC30-3533-04 (topic 15) [http://tn5250.sourceforge.net/resources.html]
+The manual that describes the 5250 data stream is 5494 Remote Control Unit, Functions Reference. SC30-3533-04 (topic 15) 
+https://ibmdocs.pocnet.net/SC30-3533-04.pdf
 
 
 The purpose of this program is to demo an example of a program using UDDS.
