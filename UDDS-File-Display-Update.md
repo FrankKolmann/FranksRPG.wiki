@@ -1807,7 +1807,7 @@ F1-HEX F2-Return F3-Exit F19-Prev_fld F20-More_fld
 0123456789ABCDEF
 </pre>
 
-[[#top]]
+
 
 ### ===DISP1  RPG===
 
@@ -3599,7 +3599,7 @@ F1-HEX F2-Return F3-Exit F19-Prev_fld F20-More_fld
 
 </pre>
 
-[[#top]]
+
 
 ### ===DISP2  RPG===
 
@@ -5392,7 +5392,7 @@ F1-HEX F2-Return F3-Exit F19-Prev_fld F20-More_fld
 
 </pre>
 
-[[#top]]
+
 
 ### ===DUSP  RPG===
 
@@ -7761,7 +7761,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 </pre>
 
-[[#top]]
+
 
 ### ===DUSP1  RPG===
 
@@ -10076,7 +10076,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 </pre>
 
-[[#top]]
+
 
 ### ===DUSP2  RPG===
 
@@ -12391,7 +12391,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 </pre>
 
-[[#top]]
+
 
 
 ### ===DISPF   DSPF ===
@@ -12407,8 +12407,6 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
      A                                      INVITE
 </pre>
 
-
-[[#top]]
 
 ## == WRAPPER CODE ==
 
@@ -12449,7 +12447,6 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 </pre>
 
-[[#top]]
 
 ### ===DIS    CL ===
 
@@ -12556,7 +12553,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DIS1    CL ===
 
@@ -12717,7 +12713,6 @@ END:  ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DIS3    CL ===
 
@@ -12776,7 +12771,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DIS4    CL ===
 
@@ -12826,7 +12820,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DISBIN    CL ===
 
@@ -12847,7 +12840,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DISF    CL ===
 
@@ -12878,10 +12870,6 @@ DCLF KF
 ENDPGM
 
 </pre>
-
-[[#top]]
-
-
 
 ### ===DISV    CL ===
 
@@ -12964,9 +12952,6 @@ IF (&ERROR)   (SNDPGMMSG MSGID(CPF0002) MSGF(QCPFMSG) MSGTYPE(*ESCAPE))
 ENDPGM
 
 </pre>
-
-[[#top]]
-
 
 ### ===DISPR   RPG ===
 
@@ -13545,7 +13530,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DISPRF   DSPF  ===
 
@@ -13633,8 +13617,6 @@ ENDPGM
      A                                  3 21'COMP'
 
 </pre>
-
-[[#top]]
 
 
 ### ===DISPY   RPG ===
@@ -14505,7 +14487,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===DISPYF   RPG ===
 
@@ -14595,8 +14576,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
-
 ### ===DISPX  DSPF ===
 
 <pre>
@@ -14625,7 +14604,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### ===FFDL01 LF ===
 
@@ -14634,8 +14612,6 @@ ENDPGM
                 K WHFILE
 
 </pre>
-
-[[#top]]
 
 
 ### === COMPILE CL     ===
@@ -14744,7 +14720,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### === TESTPF  PF      ===
 
@@ -14772,8 +14747,6 @@ ENDPGM
      A          K SERVU
 
 </pre>
-
-[[#top]]
 
 ### === TESTPF1  PF      ===
 
@@ -14805,7 +14778,6 @@ ENDPGM
 
 </pre>
 
-[[#top]]
 
 ### === TESTPF2  PF      ===
 
@@ -14843,4 +14815,3 @@ ENDPGM
 
 </pre>
 
-[[#top]]
