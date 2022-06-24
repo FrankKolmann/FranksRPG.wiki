@@ -1,3 +1,8 @@
+
+## == CXMPILE ===
+
+<pre>
+
 /* COMPILE OBJECTS                    */
 /* CRTBNDCL   PGM(KOLMANN/CXMPILE) SRCFILE(KOLMANN/XDDSSRC)     */
 /*            SRCMBR(CXMPILE) OUTPUT(*NONE) REPLACE(*YES)       */
@@ -93,3 +98,4 @@ CRTBNDCL   PGM(&LIB/DSPDVR) SRCFILE(&LIB/&SRCF) +
 
 
 ENDPGM
+</pre>
