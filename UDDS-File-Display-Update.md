@@ -1,6 +1,6 @@
 [TOC]
 
-==UDDS PROGRAMS THAT SHOW FILES FIELDS AND RELATIONS AND ALLOWS UPDATE ==
+## ==UDDS PROGRAMS THAT SHOW FILES FIELDS AND RELATIONS AND ALLOWS UPDATE ==
 The manual that describes the 5250 data stream is 5494 Remote Control Unit, Functions Reference. SC30-3533-04 (topic 15) [http://tn5250.sourceforge.net/resources.html]
 
 
@@ -17,7 +17,7 @@ The COMPILE CL will create the objects once you have copied the source code into
 Once compiled the command to run it is  'DSPFL  yourlib/yourfile '
 
 
-===DISP  RPG===
+### ===DISP  RPG===
 
 <pre>
      H*eywords++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++Comments+++++++++++
