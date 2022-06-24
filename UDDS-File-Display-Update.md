@@ -1,6 +1,6 @@
-#
+#  ==UDDS PROGRAMS
 
-## ==UDDS PROGRAMS THAT SHOW FILES FIELDS AND RELATIONS AND ALLOWS UPDATE ==
+##  SHOW FILES FIELDS AND RELATIONS AND ALLOWS UPDATE ==
 
 The manual that describes the 5250 data stream is 5494 Remote Control Unit, Functions Reference. SC30-3533-04 (topic 15) [http://tn5250.sourceforge.net/resources.html]
 
@@ -1809,7 +1809,7 @@ F1-HEX F2-Return F3-Exit F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-===DISP1  RPG===
+### ===DISP1  RPG===
 
 <pre>
      H*eywords++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++Comments+++++++++++
@@ -3601,7 +3601,7 @@ F1-HEX F2-Return F3-Exit F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-===DISP2  RPG===
+### ===DISP2  RPG===
 
 <pre>
      H*eywords++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++Comments+++++++++++
@@ -5394,7 +5394,7 @@ F1-HEX F2-Return F3-Exit F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-===DUSP  RPG===
+### ===DUSP  RPG===
 
 <pre>
      H*eywords++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++Comments+++++++++++
@@ -7763,7 +7763,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-===DUSP1  RPG===
+### ===DUSP1  RPG===
 
 <pre>
      H*eywords++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++Comments+++++++++++
@@ -10078,7 +10078,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-===DUSP2  RPG===
+### ===DUSP2  RPG===
 
 <pre>
      H*eywords++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++Comments+++++++++++
@@ -12394,7 +12394,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 [[#top]]
 
 
-===DISPF   DSPF ===
+### ===DISPF   DSPF ===
 
 <pre>
      A                                      DSPSIZ(24 80 *DS3)
@@ -12410,9 +12410,9 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-== WRAPPER CODE ==
+## == WRAPPER CODE ==
 
-===DSPFL    CMD ===
+### ===DSPFL    CMD ===
 
 <pre>
   /*   TO COMPILE */
@@ -12451,7 +12451,7 @@ F1-HEX F2-Return F3-Exit F6-Update F9-Add F11-Del F19-Prev_fld F20-More_fld
 
 [[#top]]
 
-===DIS    CL ===
+### ===DIS    CL ===
 
 <pre>
 
@@ -12558,7 +12558,7 @@ ENDPGM
 
 [[#top]]
 
-===DIS1    CL ===
+### ===DIS1    CL ===
 
 <pre>
 /* CALLED BY DIS TO DRIVE SELECTION OF UDDS RPG PROGRAM */
@@ -12719,7 +12719,7 @@ END:  ENDPGM
 
 [[#top]]
 
-===DIS3    CL ===
+### ===DIS3    CL ===
 
 <pre>
 
@@ -12778,7 +12778,7 @@ ENDPGM
 
 [[#top]]
 
-===DIS4    CL ===
+### ===DIS4    CL ===
 
 <pre>
 
@@ -12828,7 +12828,7 @@ ENDPGM
 
 [[#top]]
 
-===DISBIN    CL ===
+### ===DISBIN    CL ===
 
 <pre>
 /* NUMERIC TO BINARY CONVERTER  */
@@ -12849,7 +12849,7 @@ ENDPGM
 
 [[#top]]
 
-===DISF    CL ===
+### ===DISF    CL ===
 
 <pre>
 
@@ -12883,7 +12883,7 @@ ENDPGM
 
 
 
-===DISV    CL ===
+### ===DISV    CL ===
 
 <pre>
 /* VALIDITY CHECKER FOR DSPFL COMMAND */
@@ -12968,7 +12968,7 @@ ENDPGM
 [[#top]]
 
 
-===DISPR   RPG ===
+### ===DISPR   RPG ===
 
 <pre>
      H OPTIMIZE(*NONE) OPTION(*NODEBUGIO)
@@ -13547,7 +13547,7 @@ ENDPGM
 
 [[#top]]
 
-===DISPRF   DSPF  ===
+### ===DISPRF   DSPF  ===
 
 <pre>
 
@@ -13637,7 +13637,7 @@ ENDPGM
 [[#top]]
 
 
-===DISPY   RPG ===
+### ===DISPY   RPG ===
 
 <pre>
      H OPTIMIZE(*NONE) OPTION(*NODEBUGIO)
@@ -14507,7 +14507,7 @@ ENDPGM
 
 [[#top]]
 
-===DISPYF   RPG ===
+### ===DISPYF   RPG ===
 
 <pre>
 
@@ -14597,7 +14597,7 @@ ENDPGM
 
 [[#top]]
 
-===DISPX  DSPF ===
+### ===DISPX  DSPF ===
 
 <pre>
      A                                      DSPSIZ(24 80 *DS3)
@@ -14627,7 +14627,7 @@ ENDPGM
 
 [[#top]]
 
-===FFDL01 LF ===
+### ===FFDL01 LF ===
 
 <pre>
      A          R QWHDRFFD                  PFILE(FFD)
@@ -14638,7 +14638,7 @@ ENDPGM
 [[#top]]
 
 
-=== COMPILE CL     ===
+### === COMPILE CL     ===
 
 <pre>
 /* COMPILE OBJECTS                    */
@@ -14746,7 +14746,7 @@ ENDPGM
 
 [[#top]]
 
-=== TESTPF  PF      ===
+### === TESTPF  PF      ===
 
 <pre>
      A          R TESTR
@@ -14775,7 +14775,7 @@ ENDPGM
 
 [[#top]]
 
-=== TESTPF1  PF      ===
+### === TESTPF1  PF      ===
 
 <pre>
      A          R TESTR
@@ -14807,7 +14807,7 @@ ENDPGM
 
 [[#top]]
 
-=== TESTPF2  PF      ===
+### === TESTPF2  PF      ===
 
 <pre>
 
