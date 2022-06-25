@@ -4,9 +4,9 @@
 <pre>
 
 /* COMPILE OBJECTS                    */
-/* CRTBNDCL   PGM(KOLMANN/CXMPILE) SRCFILE(KOLMANN/XDDSSRC)     */
+/* CRTBNDCL   PGM(&LIB/CXMPILE) SRCFILE(&LIB/XDDSSRC)     */
 /*            SRCMBR(CXMPILE) OUTPUT(*NONE) REPLACE(*YES)       */
-/* call cxmpile ('KOLMANN' 'XDDSSRC')                           */
+/* call cxmpile ('&LIB' 'XDDSSRC')                           */
 PGM (&LIB &SRCF)
 
 DCL &LIB  *CHAR  10
@@ -446,7 +446,7 @@ ENDPGM
       *    end-ds ;
       * /end-free
       *
-     D KOLMANN_TESTPFN_TESTR_nmap_t...
+     D TESTLIB_TESTPFN_TESTR_nmap_t...
      D                 DS                  qualified align
      D   ACTIV                         N
      D   NULL1                         N
@@ -465,7 +465,7 @@ ENDPGM
      D   DESCP                         N
      D   DESCP2                        N
 
-     D KOLMANN_TESTPFN_TESTR_nkmap_t...
+     D TESTLIB_TESTPFN_TESTR_nkmap_t...
      D                 DS                  qualified align
      D   ACTIV                         N
      D   CMPNO                         N
@@ -964,12 +964,12 @@ ENDPGM
         //       EXCEPT ADDREC;
 
            // Set NULL byte MAP
-       KOLMANN_TESTPFN_TESTR_nmap_t  = *all'0';
-       KOLMANN_TESTPFN_TESTR_nkmap_t = *all'0';
+       TESTLIB_TESTPFN_TESTR_nmap_t  = *all'0';
+       TESTLIB_TESTPFN_TESTR_nkmap_t = *all'0';
 
-            xn.in_null_map = %addr(KOLMANN_TESTPFN_TESTR_nmap_t);
-            xn.null_key_map = %addr(KOLMANN_TESTPFN_TESTR_nkmap_t);
-            xn.out_null_map = %addr(KOLMANN_TESTPFN_TESTR_nmap_t);
+            xn.in_null_map = %addr(TESTLIB_TESTPFN_TESTR_nmap_t);
+            xn.null_key_map = %addr(TESTLIB_TESTPFN_TESTR_nkmap_t);
+            xn.out_null_map = %addr(TESTLIB_TESTPFN_TESTR_nmap_t);
             XN.NULL_MAP_LEN = numfld;
             XN.nullkymaplen = numkey;
             record = data;
@@ -3725,7 +3725,7 @@ ENDPGM
 
 <pre>
 
-     A*%%TS  SD  20101208  163705  KOLMANNF    REL-V5R4M0  5722-WDS
+     A*%%TS  SD  20101208  163705       REL-V5R4M0  5722-WDS
      A*
       * REQUIRES FILES TO COMPILE
       *   CRTDUPOBJ  OBJ(QAFDSELO) FROMLIB(QSYS)
@@ -3740,7 +3740,7 @@ ENDPGM
      A                                      CF03(03)
      A                                      CF12(12)
      A          R S01                       SFL
-     A*%%TS  SD  20101208  163705  KOLMANNF    REL-V5R4M0  5722-WDS
+     A*%%TS  SD  20101208  163705      REL-V5R4M0  5722-WDS
      A            S01FUNC        2A  I  4  3
      A  55
      AO 56                                  DSPATR(PR)
@@ -3756,7 +3756,7 @@ ENDPGM
      A            S01APKSIN R        O  4 57REFFLD(QWHFDACP/APKSIN QTEMP/REL)
      A            S01APKEYF R        O  4 61REFFLD(QWHFDACP/APKEYF QTEMP/REL)
      A          R C01                       SFLCTL(S01)
-     A*%%TS  SD  20101208  163705  KOLMANNF    REL-V5R4M0  5722-WDS
+     A*%%TS  SD  20101208  163705       REL-V5R4M0  5722-WDS
      A                                      SFLSIZ(0019)
      A                                      SFLPAG(0018)
      A                                      OVERLAY
@@ -4704,7 +4704,7 @@ ENDPGM
 
 <pre>
 
-     A*%%TS  SD  20101203  131649  KOLMANNF    REL-V5R4M0  5722-WDS
+     A*%%TS  SD  20101203  131649       REL-V5R4M0  5722-WDS
      A*  90/01/08  12:52:36                REL-R01M02  5728-PW1
      A*            16:33:07                REL-R08M00  5714-UT1
      A*%%EC
@@ -4720,7 +4720,7 @@ ENDPGM
      A*****
      A*            15:04:39                REL-R08M00  5714-UT1
      A          R S01                       SFL
-     A*%%TS  SD  20101203  131649  KOLMANNF    REL-V5R4M0  5722-WDS
+     A*%%TS  SD  20101203  131649       REL-V5R4M0  5722-WDS
      A  40                                  SFLNXTCHG
      A            S01OPT         2A  B  7  2
      A            S01KEYFLD      2A  O  7  5DSPATR(HI)
@@ -4742,7 +4742,7 @@ ENDPGM
      A*****
      A*
      A          R C01                       SFLCTL(S01)
-     A*%%TS  SD  20101203  131649  KOLMANNF    REL-V5R4M0  5722-WDS
+     A*%%TS  SD  20101203  131649       REL-V5R4M0  5722-WDS
      A                                      SFLSIZ(0015)
      A                                      SFLPAG(0014)
      A  88                                  CSRLOC(ROW01      COL01)
